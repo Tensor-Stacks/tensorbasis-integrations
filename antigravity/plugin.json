@@ -1,0 +1,7 @@
+{
+  "name": "tensorbasis",
+  "version": "0.2.1",
+  "description": "Review product matches and compare saved competitor prices in TensorBasis.",
+  "homepage": "https://app.tensorbasis.com/connect",
+  "logo": "logo.png"
+}

@@ -25,6 +25,18 @@ Native installation/authentication and public marketplace acceptance are separat
 
 openai/ contains Agent Plugins 1.0.0 plugin.json, mcp.json and skills/. ZIP the contents of that directory, not its parent, for a native-root portable package. Complete identity/domain verification, OAuth connection, review metadata and sample-account checks separately. Metadata or skill updates require a new package; hosted tool metadata requires deployment/rescan. The configs/codex.toml file is a manual merge template; preserve unrelated user settings.
 
+## Google Antigravity
+
+Use the [native plugin](antigravity/) with the Antigravity CLI. From this repository's root, review the two skills and hosted MCP configuration, then run:
+
+```sh
+agy plugin validate --strict ./antigravity
+agy plugin install ./antigravity
+agy plugin list
+```
+
+Sign in to TensorBasis when prompted. Select only read permissions for price gap and match reviews. Install just one TensorBasis plugin per client. Marketplace approval and authenticated client compatibility are separate from manifest validation.
+
 ## Gemini CLI
 
 gemini-extension.json and both skills are at this repository's absolute root. The Gemini 0.2.1 compatibility fix explicitly lists both read-only instruction files in contextFileName, so older clients can load them as context even without native skills-directory discovery. Gemini CLI 0.6.1 local installation/listing and native context-file resolution were verified in isolated profiles; this is not authenticated MCP, chat skill invocation, latest-client or gallery acceptance. Other client bundles remain 0.2.0; the existing Official MCP Registry release is separate and unchanged.
