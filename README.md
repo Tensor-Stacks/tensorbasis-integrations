@@ -6,7 +6,14 @@ These allowlisted native manifests and bounded read-only skills are reviewable c
 
 ## Claude Code
 
-This repository root is a marketplace: .claude-plugin/marketplace.json points to ./claude. Use the actual published repository URL; no repository URL is invented here. Validate syntax with: claude plugin validate --strict ./claude. Native plugin files and both skills are inside claude/. Do not add a duplicate manual MCP entry alongside the plugin.
+Install the TensorBasis plugin from this repository in Claude Code.
+
+```text
+/plugin marketplace add Tensor-Stacks/tensorbasis-integrations
+/plugin install tensorbasis@tensorbasis-integrations
+```
+
+Open `/mcp`, connect TensorBasis and approve only the read access you need. Try “Compare my saved prices and flag any stale data.” Keep tool confirmations enabled. [Privacy](https://tensorbasis.com/privacy) · [Support](https://tensorbasis.com/tools/support)
 
 ## Cursor
 
@@ -22,7 +29,7 @@ openai/ contains Agent Plugins 1.0.0 plugin.json, mcp.json and skills/. ZIP the 
 
 gemini-extension.json and both skills are at this repository's absolute root. The Gemini 0.2.1 compatibility fix explicitly lists both read-only instruction files in contextFileName, so older clients can load them as context even without native skills-directory discovery. Gemini CLI 0.6.1 local installation/listing and native context-file resolution were verified in isolated profiles; this is not authenticated MCP, chat skill invocation, latest-client or gallery acceptance. Other client bundles remain 0.2.0; the existing Official MCP Registry release is separate and unchanged.
 
-Use the actual public repository URL for gemini extensions install after reviewing trust/auth prompts. Gallery discovery also requires the gemini-cli-extension GitHub topic; crawler acceptance is not established by this export. This targets Gemini CLI, not consumer Gemini, Google AI Mode or Antigravity.
+Run `gemini extensions install https://github.com/Tensor-Stacks/tensorbasis-integrations` and review trust and authentication prompts. Gallery discovery also requires the gemini-cli-extension GitHub topic; crawler acceptance is not established by this export. This targets Gemini CLI, not consumer Gemini, Google AI Mode or Antigravity.
 
 ## VS Code / Copilot
 
@@ -42,6 +49,6 @@ server.json is registry metadata, not evidence of registry ownership or a new pu
 
 ## Licensing and checksums
 
-No software license grant is supplied or inferred. Public visibility is not authorization to relicense, and this package does not grant rights to private application source. Do not add an SPDX license or accept publisher terms without the owner's authorization. Third-party platform terms remain separate.
+The [MIT license](claude/LICENSE) covers only the Claude plugin configuration and skills under `claude/`. Branding, logos, trademarks, application source, the hosted service and other integrations are excluded.
 
-SHA256SUMS covers every other file in this exact allowlisted export. Bytes are deterministic; timestamps and filesystem permissions are not part of the checksum contract. Review before publishing. The historical 2026-11-01 exporter/release is not modified.
+SHA256SUMS records the Git file contents of this export, excluding the checksum file itself.

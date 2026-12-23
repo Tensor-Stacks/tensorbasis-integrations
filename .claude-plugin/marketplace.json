@@ -1,7 +1,8 @@
 {
   "name": "tensorbasis-integrations",
+  "metadata": { "description": "Review product matches and competitor prices in TensorBasis." },
   "owner": { "name": "Tensorbasis" },
   "plugins": [
-    { "name": "tensorbasis", "source": "./claude", "description": "Tensorbasis hosted MCP connection (OAuth deployment verification required)." }
+    { "name": "tensorbasis", "source": "./claude", "description": "Compare saved prices and review product matches with TensorBasis." }
   ]
 }
