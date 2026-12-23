@@ -1,7 +1,8 @@
 {
   "name": "tensorbasis",
-  "version": "0.2.0",
-  "description": "Connect your Tensorbasis account to compare competitor catalogs and prices.",
+  "version": "0.2.1",
+  "privacyPolicyUrl": "https://tensorbasis.com/privacy",
+  "description": "Review product matches and compare saved competitor prices in TensorBasis.",
   "author": { "name": "Tensorbasis" },
   "homepage": "https://app.tensorbasis.com/connect",
   "mcpServers": "./.mcp.json"
